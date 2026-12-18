@@ -1,14 +1,12 @@
 # Hi, I'm Penghui 👋
 
-Data, AI, and things I build along the way.
+I build Agent Skills for data analysis and AI evaluation.
 
-### [Penghui Skills](https://github.com/penghuihou8-afk/penghui-skills)
-
-Small tools for questions I keep running into. [中文说明](https://github.com/penghuihou8-afk/penghui-skills/blob/main/README.zh-CN.md)
-
-| Skill | What I use it for |
+| Project | The question it helps answer |
 | --- | --- |
-| [MCP Doctor](https://github.com/penghuihou8-afk/penghui-skills/tree/main/skills/mcp-doctor) | Narrow down why a tool change broke a request |
-| [Trace Analyzer](https://github.com/penghuihou8-afk/penghui-skills/tree/main/skills/trace-analyzer) | Explain where time went across parallel calls |
-| [Markdown Evaluator](https://github.com/penghuihou8-afk/penghui-skills/tree/main/skills/markdown-evaluator) | Find regressions hidden by a higher pass rate |
-| [Alert Simulator](https://github.com/penghuihou8-afk/penghui-skills/tree/main/skills/alert-simulator) | See which incidents a quieter alert rule would miss |
+| [TraceScope](https://github.com/penghuihou8-afk/tracescope) | Why do 28.8 seconds of spans fit into a 10-second run? |
+| [MarkProbe](https://github.com/penghuihou8-afk/markprobe) | Which documents regressed even as the pass rate rose? |
+| [AlertLab](https://github.com/penghuihou8-afk/alertlab) | Which incidents would a quieter alert miss? |
+| [MCP Doctor](https://github.com/penghuihou8-afk/mcp-doctor) | Which change should I isolate first when a request fails? |
+
+Each project includes an offline browser demo, sample data and a guide in English and Chinese.
