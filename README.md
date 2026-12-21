@@ -6,7 +6,7 @@ I build Agent Skills for data analysis and AI evaluation.
 | --- | --- |
 | [TraceScope](https://github.com/penghuihou8-afk/tracescope) | Why do 28.8 seconds of spans fit into a 10-second run? |
 | [Markdown Eval](https://github.com/penghuihou8-afk/markdown-eval) | Where did the Markdown report miss the brief, and how can I fix it? |
-| [AlertLab](https://github.com/penghuihou8-afk/alertlab) | Which incidents would a quieter alert miss? |
+| [Alert Backtest](https://github.com/penghuihou8-afk/alert-backtest) | Which incidents would a quieter alert miss? |
 | [MCP Doctor](https://github.com/penghuihou8-afk/mcp-doctor) | Which change should I isolate first when a request fails? |
 
 Each project includes an offline browser demo, sample data and a guide in English and Chinese.
